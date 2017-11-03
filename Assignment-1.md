@@ -13,6 +13,7 @@ The data set is composed of three parts:
 •	Points of testing data, and
 •	Points of validation data
 # Workflow
+![flow](https://github.com/NBALAJI95/Deep-Learning/blob/master/Assignment/Deep%20Learning%20Assignment%20-%201/Screenshot_1_Assignment-1.png)
  
 # Parameters
 Learning Rate = 0.075
@@ -47,3 +48,5 @@ Epoch: 0024 cost= 0.271818635
 Epoch: 0025 cost= 0.271095491
 # Conclusion
 As the result, we trained a regression-model to look at the pictures of numbers written by hand and predict what they really are.
+# Output
+![op](https://github.com/NBALAJI95/Deep-Learning/blob/master/Assignment/Deep%20Learning%20Assignment%20-%201/Screenshot_2_Assignment-1.png)
