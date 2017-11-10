@@ -9,8 +9,10 @@
 
 ![](https://github.com/NBALAJI95/Deep-Learning/blob/master/inClass/5%20(4).png)
 
+BEFORE MODIFICATION
 ![](https://github.com/NBALAJI95/Deep-Learning/blob/master/inClass/5%20(5).png)
 
+AFTER MODIFICATION
 ![](https://github.com/NBALAJI95/Deep-Learning/blob/master/inClass/5%20(2).png)
 
 ![](https://github.com/NBALAJI95/Deep-Learning/blob/master/inClass/5%20(1).png)
